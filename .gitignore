@@ -1,0 +1,40 @@
+# Local credentials and signing material
+senhas.txt
+.env
+.env.*
+!.env.example
+credentials.json
+service-account*.json
+key.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+id_rsa
+id_ed25519
+
+# Local tooling and generated output
+/AGENTS.md
+/.local/
+.codex/
+.idea/
+.vscode/
+.vercel/
+.dart_tool/
+.gradle/
+.cxx/
+build/
+local.properties
+
+# Keep large media out of the source history
+*.mp4
+*.mov
+*.webm
+*.mkv
+/docs/DEVSEE_SPEC.md
+/docs/PROGRESS.md
+/DevSee_App_Icon.png
+/Logo_DevSee_App_Horizontal.png
+/Logo_DevSee_App_Vertical.png
