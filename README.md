@@ -6,6 +6,8 @@ DevSee is a Flutter community prototype for developers, students, and makers. Ex
 
 **v0.1.0 is a visual prototype.** It opens with fictional, local data. Posts, reactions, project updates, and preferences live in memory for the current session. The demo runs without an account, backend, or environment variables.
 
+**[Try DevSee in your browser](https://gabriel-silira.github.io/DevSee/)**. Go through or skip onboarding, then select **Continue in Demo Mode**.
+
 ## Screenshots
 
 These captures come from the Flutter Web build with the bundled demo data.
